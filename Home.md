@@ -1,12 +1,12 @@
 # Wöchterbuch
 
-## Описание
+## Description
 
 Möchten Sie die Artikeln für die Wöchter lernen? Dann diese Applikation ist für Sie!
-Добавляйте слова в словарь, просматривайте словарь и тренируйте артикли.
+Add words to a dictionary and train articles for them.
 
-![image](https://github.com/user-attachments/assets/27af9798-5c8c-4beb-ad53-85e9a7e9bea5)
-![image](https://github.com/user-attachments/assets/1e3fd6b7-5544-4864-be56-c47a8a48199e)
-![image](https://github.com/user-attachments/assets/bb09475e-e3d3-4916-b276-9aa92b7f4c19)
+![image](https://github.com/user-attachments/assets/c0cc4e48-1ece-4fa5-8618-b964796dbbd4)
+![image](https://github.com/user-attachments/assets/c3fe65e2-49e2-488b-8eea-ac7431e2a03a)
+![image](https://github.com/user-attachments/assets/4babdec7-0087-4826-8a37-c425ff3c934b)
 
 
