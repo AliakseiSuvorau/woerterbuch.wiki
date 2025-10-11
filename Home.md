@@ -1,3 +1,3 @@
 # Wöchterbuch
 
-- [API](Home/API)
+- [API](/API)
