@@ -6,7 +6,7 @@
 - `POST /word/edit`
 - `DELETE /word/delete`
 - `GET /dictionary/list`
-- `GET /dictionary/getRandom`
+- `GET /dictionary/getRandomBatch`
 - `POST /dictionary/upload`
 
 ## Endpoints description
@@ -139,7 +139,7 @@ Request does not contain body, but has the following query parameters:
 - If there are less words than requested, then maximum possible number of words will be returned. For example, if there are only 14 words and we ask for the second page of 8 words, then we will get only 6 words.
 - If is expected that number of page in the request is at least 1.
 
-### `GET /dictionary/getRandom`
+### `GET /dictionary/getRandomBatch`
 
 Gets a random subset of shuffled words for training mode.
 
