@@ -2,16 +2,16 @@
 
 ## List of endpoints
 
-- `POST /dictionary/word/add`
-- `POST /dictionary/word/edit`
-- `DELETE /dictionary/word/delete`
+- `POST /word/add`
+- `POST /word/edit`
+- `DELETE /word/delete`
 - `GET /dictionary/list`
 - `GET /dictionary/getRandom`
 - `POST /dictionary/upload`
 
 ## Endpoints description
 
-### `POST /dictionary/word/add`
+### `POST /word/add`
 
 Adds a word to the dictionary.
 
@@ -34,7 +34,7 @@ Contains no body.
 
 - If a word already exists (the word **and** its translation coincide), then it it skipped. The return status code is 200.
 
-### `POST /dictionary/word/edit`
+### `POST /word/edit`
 
 Edits the word. One can change article, word or its translation.
 
@@ -58,7 +58,7 @@ Contains no body.
 
 - If no data is changed, no error is displayed and status code 200 is returned.
 
-### `DELETE /dictionary/word/delete`
+### `DELETE /word/delete`
 
 Deletes the word.
 
